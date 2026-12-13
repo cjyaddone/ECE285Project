@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.vscode/
+.ruff_cache/
+
+# Generated data and results
+outputs/
+outputs_*/
+FeasibilityCheck/data/
+Reports/final/figures/
+Reports/final/data/
+
+# Third-party code (TRELLIS is a submodule; Windows builds are local)
+FeasibilityCheck/third_party_windows/*
+!FeasibilityCheck/third_party_windows/build_wheel.py
+!FeasibilityCheck/third_party_windows/build_ext.bat
+
+# Large binaries
+*.glb
+*.npz
+*.pt
+*.pth
+*.ckpt
+*.whl

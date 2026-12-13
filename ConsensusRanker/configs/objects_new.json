@@ -1,0 +1,214 @@
+{
+ "objects": [
+  {
+   "name": "Schleich_Allosaurus",
+   "short": "allosaurus",
+   "category": "thin_parts",
+   "input_azimuth_deg": 210,
+   "source": "ranker_extension"
+  },
+  {
+   "name": "Schleich_Bald_Eagle",
+   "short": "eagle",
+   "category": "thin_parts",
+   "input_azimuth_deg": 105,
+   "source": "ranker_extension"
+  },
+  {
+   "name": "Schleich_Lion_Action_Figure",
+   "short": "lion",
+   "category": "thin_parts",
+   "input_azimuth_deg": 285,
+   "source": "ranker_extension"
+  },
+  {
+   "name": "Schleich_S_Bayala_Unicorn_70432",
+   "short": "unicorn",
+   "category": "thin_parts",
+   "input_azimuth_deg": 30,
+   "source": "ranker_extension"
+  },
+  {
+   "name": "Schleich_Therizinosaurus_ln9cruulPqc",
+   "short": "therizinosaurus",
+   "category": "thin_parts",
+   "input_azimuth_deg": 105,
+   "source": "ranker_extension"
+  },
+  {
+   "name": "Schleich_Hereford_Bull",
+   "short": "bull",
+   "category": "thin_parts",
+   "input_azimuth_deg": 210,
+   "source": "ranker_extension"
+  },
+  {
+   "name": "Schleich_African_Black_Rhino",
+   "short": "rhino",
+   "category": "thin_parts",
+   "input_azimuth_deg": 45,
+   "source": "ranker_extension"
+  },
+  {
+   "name": "Dino_3",
+   "short": "dino3",
+   "category": "thin_parts",
+   "input_azimuth_deg": 120,
+   "source": "ranker_extension"
+  },
+  {
+   "name": "Dino_4",
+   "short": "dino4",
+   "category": "thin_parts",
+   "input_azimuth_deg": 120,
+   "source": "ranker_extension"
+  },
+  {
+   "name": "Kotobuki_Saucer_Dragon_Fly",
+   "short": "saucer",
+   "category": "symmetric",
+   "input_azimuth_deg": 0,
+   "source": "ranker_extension"
+  },
+  {
+   "name": "My_Little_Pony_Princess_Celestia",
+   "short": "pony",
+   "category": "thin_parts",
+   "input_azimuth_deg": 0,
+   "source": "ranker_extension"
+  },
+  {
+   "name": "HELICOPTER",
+   "short": "helicopter",
+   "category": "thin_parts",
+   "input_azimuth_deg": 30,
+   "source": "ranker_extension"
+  },
+  {
+   "name": "TURBOPROP_AIRPLANE_WITH_PILOT",
+   "short": "turboprop",
+   "category": "thin_parts",
+   "input_azimuth_deg": 45,
+   "source": "ranker_extension"
+  },
+  {
+   "name": "Diamond_Visions_Scissors_Red",
+   "short": "scissors",
+   "category": "thin_parts",
+   "input_azimuth_deg": 180,
+   "source": "ranker_extension"
+  },
+  {
+   "name": "Cole_Hardware_Hammer_Black",
+   "short": "hammer",
+   "category": "thin_parts",
+   "input_azimuth_deg": 120,
+   "source": "ranker_extension"
+  },
+  {
+   "name": "Nintendo_Yoshi_Action_Figure",
+   "short": "yoshi",
+   "category": "hidden_back",
+   "input_azimuth_deg": 225,
+   "source": "ranker_extension"
+  },
+  {
+   "name": "Teenage_Mutant_Ninja_Turtles_Rahzar_Action_Figure",
+   "short": "rahzar",
+   "category": "hidden_back",
+   "input_azimuth_deg": 60,
+   "source": "ranker_extension"
+  },
+  {
+   "name": "Transformers_Age_of_Extinction_Stomp_and_Chomp_Grimlock_Figure",
+   "short": "grimlock",
+   "category": "hidden_back",
+   "input_azimuth_deg": 240,
+   "source": "ranker_extension"
+  },
+  {
+   "name": "Transformers_Age_of_Extinction_Mega_1Step_Bumblebee_Figure",
+   "short": "bumblebee",
+   "category": "hidden_back",
+   "input_azimuth_deg": 300,
+   "source": "ranker_extension"
+  },
+  {
+   "name": "Guardians_of_the_Galaxy_Galactic_Battlers_Rocket_Raccoon_Figure",
+   "short": "rocket",
+   "category": "hidden_back",
+   "input_azimuth_deg": 45,
+   "source": "ranker_extension"
+  },
+  {
+   "name": "Android_Figure_Panda",
+   "short": "android",
+   "category": "hidden_back",
+   "input_azimuth_deg": 330,
+   "source": "ranker_extension"
+  },
+  {
+   "name": "MINI_EXCAVATOR",
+   "short": "excavator",
+   "category": "hidden_back",
+   "input_azimuth_deg": 60,
+   "source": "ranker_extension"
+  },
+  {
+   "name": "SCHOOL_BUS",
+   "short": "school_bus",
+   "category": "hidden_back",
+   "input_azimuth_deg": 210,
+   "source": "ranker_extension"
+  },
+  {
+   "name": "CHICKEN_RACER",
+   "short": "chicken_racer",
+   "category": "hidden_back",
+   "input_azimuth_deg": 180,
+   "source": "ranker_extension"
+  },
+  {
+   "name": "Elephant",
+   "short": "elephant",
+   "category": "hidden_back",
+   "input_azimuth_deg": 135,
+   "source": "ranker_extension"
+  },
+  {
+   "name": "Dog",
+   "short": "dog",
+   "category": "hidden_back",
+   "input_azimuth_deg": 300,
+   "source": "ranker_extension"
+  },
+  {
+   "name": "Racoon",
+   "short": "racoon",
+   "category": "hidden_back",
+   "input_azimuth_deg": 15,
+   "source": "ranker_extension"
+  },
+  {
+   "name": "TERREX_FAST_R",
+   "short": "terrex",
+   "category": "hidden_back",
+   "input_azimuth_deg": 210,
+   "source": "ranker_extension"
+  },
+  {
+   "name": "Threshold_Porcelain_Teapot_White",
+   "short": "teapot",
+   "category": "symmetric",
+   "input_azimuth_deg": 90,
+   "source": "ranker_extension"
+  },
+  {
+   "name": "Room_Essentials_Bowl_Turquiose",
+   "short": "bowl2",
+   "category": "symmetric",
+   "input_azimuth_deg": 195,
+   "source": "ranker_extension"
+  }
+ ]
+}

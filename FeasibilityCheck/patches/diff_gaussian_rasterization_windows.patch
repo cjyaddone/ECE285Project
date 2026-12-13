@@ -1,0 +1,19 @@
+ M submodules/diff-gaussian-rasterization/diff_gaussian_rasterization.egg-info/PKG-INFO
+ M submodules/diff-gaussian-rasterization/diff_gaussian_rasterization.egg-info/SOURCES.txt
+ M submodules/diff-gaussian-rasterization/diff_gaussian_rasterization.egg-info/dependency_links.txt
+ M submodules/diff-gaussian-rasterization/diff_gaussian_rasterization.egg-info/top_level.txt
+ M submodules/diff-gaussian-rasterization/setup.py
+?? submodules/diff-gaussian-rasterization/rasterize_points_host.cpp
+diff --git a/submodules/diff-gaussian-rasterization/setup.py b/submodules/diff-gaussian-rasterization/setup.py
+index bb7220d..c3c06d6 100644
+--- a/submodules/diff-gaussian-rasterization/setup.py
++++ b/submodules/diff-gaussian-rasterization/setup.py
+@@ -24,7 +24,7 @@ setup(
+             "cuda_rasterizer/rasterizer_impl.cu",
+             "cuda_rasterizer/forward.cu",
+             "cuda_rasterizer/backward.cu",
+-            "rasterize_points.cu",
++            "rasterize_points_host.cpp",
+             "ext.cpp"],
+             extra_compile_args={"nvcc": ["-I" + os.path.join(os.path.dirname(os.path.abspath(__file__)), "third_party/glm/")]})
+         ],

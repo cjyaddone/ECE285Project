@@ -1,0 +1,151 @@
+diff --git a/trellis/modules/sparse/__init__.py b/trellis/modules/sparse/__init__.py
+index 726756c..2f913cf 100755
+--- a/trellis/modules/sparse/__init__.py
++++ b/trellis/modules/sparse/__init__.py
+@@ -21,7 +21,7 @@ def __from_env():
+         BACKEND = env_sparse_backend
+     if env_sparse_debug is not None:
+         DEBUG = env_sparse_debug == '1'
+-    if env_sparse_attn is not None and env_sparse_attn in ['xformers', 'flash_attn']:
++    if env_sparse_attn is not None and env_sparse_attn in ['xformers', 'flash_attn', 'sdpa']:
+         ATTN = env_sparse_attn
+         
+     print(f"[SPARSE] Backend: {BACKEND}, Attention: {ATTN}")
+diff --git a/trellis/modules/sparse/attention/full_attn.py b/trellis/modules/sparse/attention/full_attn.py
+index e9e27ae..719559b 100755
+--- a/trellis/modules/sparse/attention/full_attn.py
++++ b/trellis/modules/sparse/attention/full_attn.py
+@@ -7,6 +7,8 @@ if ATTN == 'xformers':
+     import xformers.ops as xops
+ elif ATTN == 'flash_attn':
+     import flash_attn
++elif ATTN == 'sdpa':
++    from .sdpa_varlen import varlen_sdpa, dense_sdpa
+ else:
+     raise ValueError(f"Unknown attention module: {ATTN}")
+ 
+@@ -206,6 +208,12 @@ def sparse_scaled_dot_product_attention(*args, **kwargs):
+             out = flash_attn.flash_attn_varlen_kvpacked_func(q, kv, cu_seqlens_q, cu_seqlens_kv, max(q_seqlen), max(kv_seqlen))
+         elif num_all_args == 3:
+             out = flash_attn.flash_attn_varlen_func(q, k, v, cu_seqlens_q, cu_seqlens_kv, max(q_seqlen), max(kv_seqlen))
++    elif ATTN == 'sdpa':
++        if num_all_args == 1:
++            q, k, v = qkv.unbind(dim=1)
++        elif num_all_args == 2:
++            k, v = kv.unbind(dim=1)
++        out = varlen_sdpa(q, k, v, q_seqlen, kv_seqlen)
+     else:
+         raise ValueError(f"Unknown attention module: {ATTN}")
+     
+diff --git a/trellis/modules/sparse/attention/sdpa_varlen.py b/trellis/modules/sparse/attention/sdpa_varlen.py
+new file mode 100644
+index 0000000..c6374a9
+--- /dev/null
++++ b/trellis/modules/sparse/attention/sdpa_varlen.py
+@@ -0,0 +1,40 @@
++"""
++Variable-length attention via torch SDPA (pilot patch: xformers / flash_attn have no sm_120 Windows builds).
++Mathematically equivalent to xformers BlockDiagonalMask / flash_attn varlen: softmax(q k^T / sqrt(d)) v per sequence.
++"""
++from typing import *
++import torch
++import torch.nn.functional as F
++
++
++def _pad(x: torch.Tensor, seqlen: List[int]):
++    device = x.device
++    lens = torch.tensor(seqlen, device=device)
++    S, L = len(seqlen), max(seqlen)
++    seq_idx = torch.repeat_interleave(torch.arange(S, device=device), lens)
++    starts = torch.cumsum(lens, 0) - lens
++    pos = torch.arange(x.shape[0], device=device) - starts[seq_idx]
++    out = x.new_zeros(S, L, *x.shape[1:])
++    out[seq_idx, pos] = x
++    return out, seq_idx, pos, lens
++
++
++def varlen_sdpa(q: torch.Tensor, k: torch.Tensor, v: torch.Tensor,
++                q_seqlen: List[int], kv_seqlen: List[int]) -> torch.Tensor:
++    """q: [T_Q, H, C], k: [T_KV, H, C], v: [T_KV, H, Co] -> [T_Q, H, Co]"""
++    if len(q_seqlen) == 1:
++        out = F.scaled_dot_product_attention(
++            q.unsqueeze(0).transpose(1, 2), k.unsqueeze(0).transpose(1, 2), v.unsqueeze(0).transpose(1, 2))
++        return out.transpose(1, 2)[0]
++    qp, q_idx, q_pos, _ = _pad(q, q_seqlen)
++    kp, _, _, kv_lens = _pad(k, kv_seqlen)
++    vp, _, _, _ = _pad(v, kv_seqlen)
++    mask = torch.arange(kp.shape[1], device=q.device)[None] < kv_lens[:, None]    # [S, L_KV]
++    out = F.scaled_dot_product_attention(
++        qp.transpose(1, 2), kp.transpose(1, 2), vp.transpose(1, 2), attn_mask=mask[:, None, None, :])
++    return out.transpose(1, 2)[q_idx, q_pos]
++
++
++def dense_sdpa(q: torch.Tensor, k: torch.Tensor, v: torch.Tensor) -> torch.Tensor:
++    """q, k, v: [B, N, H, C] -> [B, N, H, C]"""
++    return F.scaled_dot_product_attention(q.transpose(1, 2), k.transpose(1, 2), v.transpose(1, 2)).transpose(1, 2)
+diff --git a/trellis/modules/sparse/attention/serialized_attn.py b/trellis/modules/sparse/attention/serialized_attn.py
+index 5950b75..7cf6e98 100755
+--- a/trellis/modules/sparse/attention/serialized_attn.py
++++ b/trellis/modules/sparse/attention/serialized_attn.py
+@@ -9,6 +9,8 @@ if ATTN == 'xformers':
+     import xformers.ops as xops
+ elif ATTN == 'flash_attn':
+     import flash_attn
++elif ATTN == 'sdpa':
++    from .sdpa_varlen import varlen_sdpa, dense_sdpa
+ else:
+     raise ValueError(f"Unknown attention module: {ATTN}")
+ 
+@@ -168,6 +170,9 @@ def sparse_serialized_scaled_dot_product_self_attention(
+             out = xops.memory_efficient_attention(q, k, v)          # [B, N, H, C]
+         elif ATTN == 'flash_attn':
+             out = flash_attn.flash_attn_qkvpacked_func(qkv_feats)   # [B, N, H, C]
++        elif ATTN == 'sdpa':
++            q, k, v = qkv_feats.unbind(dim=2)                       # [B, N, H, C]
++            out = dense_sdpa(q, k, v)
+         else:
+             raise ValueError(f"Unknown attention module: {ATTN}")
+         out = out.reshape(B * N, H, C)                              # [M, H, C]
+@@ -183,6 +188,9 @@ def sparse_serialized_scaled_dot_product_self_attention(
+             cu_seqlens = torch.cat([torch.tensor([0]), torch.cumsum(torch.tensor(seq_lens), dim=0)], dim=0) \
+                         .to(qkv.device).int()
+             out = flash_attn.flash_attn_varlen_qkvpacked_func(qkv_feats, cu_seqlens, max(seq_lens)) # [M, H, C]
++        elif ATTN == 'sdpa':
++            q, k, v = qkv_feats.unbind(dim=1)                       # [M, H, C]
++            out = varlen_sdpa(q, k, v, seq_lens, seq_lens)
+ 
+     out = out[bwd_indices]      # [T, H, C]
+ 
+diff --git a/trellis/modules/sparse/attention/windowed_attn.py b/trellis/modules/sparse/attention/windowed_attn.py
+index cd642c5..eb3c293 100755
+--- a/trellis/modules/sparse/attention/windowed_attn.py
++++ b/trellis/modules/sparse/attention/windowed_attn.py
+@@ -8,6 +8,8 @@ if ATTN == 'xformers':
+     import xformers.ops as xops
+ elif ATTN == 'flash_attn':
+     import flash_attn
++elif ATTN == 'sdpa':
++    from .sdpa_varlen import varlen_sdpa, dense_sdpa
+ else:
+     raise ValueError(f"Unknown attention module: {ATTN}")
+ 
+@@ -110,6 +112,9 @@ def sparse_windowed_scaled_dot_product_self_attention(
+             out = xops.memory_efficient_attention(q, k, v)          # [B, N, H, C]
+         elif ATTN == 'flash_attn':
+             out = flash_attn.flash_attn_qkvpacked_func(qkv_feats)   # [B, N, H, C]
++        elif ATTN == 'sdpa':
++            q, k, v = qkv_feats.unbind(dim=2)                       # [B, N, H, C]
++            out = dense_sdpa(q, k, v)
+         else:
+             raise ValueError(f"Unknown attention module: {ATTN}")
+         out = out.reshape(B * N, H, C)                              # [M, H, C]
+@@ -125,6 +130,9 @@ def sparse_windowed_scaled_dot_product_self_attention(
+             cu_seqlens = torch.cat([torch.tensor([0]), torch.cumsum(torch.tensor(seq_lens), dim=0)], dim=0) \
+                         .to(qkv.device).int()
+             out = flash_attn.flash_attn_varlen_qkvpacked_func(qkv_feats, cu_seqlens, max(seq_lens)) # [M, H, C]
++        elif ATTN == 'sdpa':
++            q, k, v = qkv_feats.unbind(dim=1)                       # [M, H, C]
++            out = varlen_sdpa(q, k, v, seq_lens, seq_lens)
+ 
+     out = out[bwd_indices]      # [T, H, C]
+ 

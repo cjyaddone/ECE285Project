@@ -1,0 +1,15 @@
+{
+  "_comment": "GSO model names (Gazebo Fuel, owner GoogleResearch). input_azimuth_deg: input-camera azimuth in the GSO frame (Z-up, deg), chosen front-ish from scripts/02_render_gt.py --preview. Extend this list to scale up.",
+  "objects": [
+    {"name": "Weston_No_33_Signature_Sausage_Tonic_12_fl_oz",     "short": "bottle",      "category": "symmetric",   "input_azimuth_deg": 250},
+    {"name": "Cole_Hardware_Bowl_Scirocco_YellowBlue",            "short": "bowl",        "category": "symmetric",   "input_azimuth_deg": 30},
+    {"name": "Cole_Hardware_Mug_Classic_Blue",                    "short": "mug",         "category": "symmetric",   "input_azimuth_deg": 330},
+    {"name": "Mens_Striper_Sneaker_in_White_rnp8HUli59Y",         "short": "sneaker",     "category": "hidden_back", "input_azimuth_deg": 330},
+    {"name": "Nintendo_Mario_Action_Figure",                      "short": "mario",       "category": "hidden_back", "input_azimuth_deg": 220},
+    {"name": "FIRE_TRUCK",                                        "short": "fire_truck",  "category": "hidden_back", "input_azimuth_deg": 20},
+    {"name": "Black_Decker_CM2035B_12Cup_Thermal_Coffeemaker",    "short": "coffeemaker", "category": "hidden_back", "input_azimuth_deg": 250},
+    {"name": "Schleich_Spinosaurus_Action_Figure",                "short": "spinosaurus", "category": "thin_parts",  "input_azimuth_deg": 330},
+    {"name": "Breyer_Horse_Of_The_Year_2015",                     "short": "horse",       "category": "thin_parts",  "input_azimuth_deg": 300},
+    {"name": "Air_Hogs_Wind_Flyers_Set_Airplane_Red",             "short": "airplane",    "category": "thin_parts",  "input_azimuth_deg": 30}
+  ]
+}

@@ -1,0 +1,2020 @@
+{
+ "_comment": "40 ConsensusRanker objects + scale-up objects; group = CV grouping key",
+ "objects": [
+  {
+   "name": "Animal_Planet_Foam_2Headed_Dragon",
+   "short": "dragon2h",
+   "category": "thin_parts",
+   "group": "dragon2h",
+   "input_azimuth_deg": 225,
+   "source": "scaleup"
+  },
+  {
+   "name": "Dino_5",
+   "short": "dino5",
+   "category": "thin_parts",
+   "group": "dino_n",
+   "input_azimuth_deg": 315,
+   "source": "scaleup"
+  },
+  {
+   "name": "Weisshai_Great_White_Shark",
+   "short": "shark_w",
+   "category": "thin_parts",
+   "group": "shark_w",
+   "input_azimuth_deg": 225,
+   "source": "scaleup"
+  },
+  {
+   "name": "Shark",
+   "short": "shark",
+   "category": "thin_parts",
+   "group": "shark",
+   "input_azimuth_deg": 225,
+   "source": "scaleup"
+  },
+  {
+   "name": "Squirrel",
+   "short": "squirrel",
+   "category": "thin_parts",
+   "group": "squirrel",
+   "input_azimuth_deg": 15,
+   "source": "scaleup"
+  },
+  {
+   "name": "DRAGON_W",
+   "short": "dragon_w",
+   "category": "hidden_back",
+   "group": "dragon_w",
+   "input_azimuth_deg": 210,
+   "source": "scaleup"
+  },
+  {
+   "name": "Fisher_price_Classic_Toys_Buzzy_Bee",
+   "short": "buzzy_bee",
+   "category": "thin_parts",
+   "group": "buzzy_bee",
+   "input_azimuth_deg": 240,
+   "source": "scaleup"
+  },
+  {
+   "name": "Craftsman_Grip_Screwdriver_Phillips_Cushion",
+   "short": "screwdriver",
+   "category": "thin_parts",
+   "group": "screwdriver",
+   "input_azimuth_deg": 315,
+   "source": "scaleup"
+  },
+  {
+   "name": "OXO_Cookie_Spatula",
+   "short": "spatula",
+   "category": "thin_parts",
+   "group": "spatula",
+   "input_azimuth_deg": 255,
+   "source": "scaleup"
+  },
+  {
+   "name": "Pony_C_Clamp_1440",
+   "short": "c_clamp",
+   "category": "thin_parts",
+   "group": "c_clamp",
+   "input_azimuth_deg": 300,
+   "source": "scaleup"
+  },
+  {
+   "name": "Magnifying_Glassassrt",
+   "short": "magnifier",
+   "category": "thin_parts",
+   "group": "magnifier",
+   "input_azimuth_deg": 135,
+   "source": "scaleup"
+  },
+  {
+   "name": "Remington_1_12_inch_Hair_Straightener",
+   "short": "straightener",
+   "category": "thin_parts",
+   "group": "straightener",
+   "input_azimuth_deg": 225,
+   "source": "scaleup"
+  },
+  {
+   "name": "Razer_Kraken_Pro_headset_Full_size_Black",
+   "short": "headset_kraken",
+   "category": "thin_parts",
+   "group": "headset_kraken",
+   "input_azimuth_deg": 330,
+   "source": "scaleup"
+  },
+  {
+   "name": "Focus_8643_Lime_Squeezer_10x35x188_Enamelled_Aluminum_Light",
+   "short": "lime_squeezer",
+   "category": "thin_parts",
+   "group": "lime_squeezer",
+   "input_azimuth_deg": 300,
+   "source": "scaleup"
+  },
+  {
+   "name": "OXO_Soft_Works_Can_Opener_SnapLock",
+   "short": "can_opener",
+   "category": "thin_parts",
+   "group": "can_opener",
+   "input_azimuth_deg": 120,
+   "source": "scaleup"
+  },
+  {
+   "name": "Calphalon_Kitchen_Essentials_12_Cast_Iron_Fry_Pan_Black",
+   "short": "fry_pan",
+   "category": "symmetric",
+   "group": "fry_pan",
+   "input_azimuth_deg": 255,
+   "source": "scaleup"
+  },
+  {
+   "name": "Chefmate_8_Frypan",
+   "short": "frypan2",
+   "category": "thin_parts",
+   "group": "frypan2",
+   "input_azimuth_deg": 210,
+   "source": "scaleup"
+  },
+  {
+   "name": "BALANCING_CACTUS",
+   "short": "cactus",
+   "category": "thin_parts",
+   "group": "cactus",
+   "input_azimuth_deg": 285,
+   "source": "scaleup"
+  },
+  {
+   "name": "3D_Dollhouse_Swing",
+   "short": "dh_swing",
+   "category": "hidden_back",
+   "group": "dh_swing",
+   "input_azimuth_deg": 300,
+   "source": "scaleup"
+  },
+  {
+   "name": "3D_Dollhouse_Lamp",
+   "short": "dh_lamp",
+   "category": "thin_parts",
+   "group": "dh_lamp",
+   "input_azimuth_deg": 270,
+   "source": "scaleup"
+  },
+  {
+   "name": "3D_Dollhouse_TablePurple",
+   "short": "dh_table",
+   "category": "thin_parts",
+   "group": "dh_table",
+   "input_azimuth_deg": 330,
+   "source": "scaleup"
+  },
+  {
+   "name": "GARDEN_SWING",
+   "short": "garden_swing",
+   "category": "thin_parts",
+   "group": "garden_swing",
+   "input_azimuth_deg": 300,
+   "source": "scaleup"
+  },
+  {
+   "name": "Lalaloopsy_Peanut_Big_Top_Tricycle",
+   "short": "tricycle",
+   "category": "thin_parts",
+   "group": "tricycle",
+   "input_azimuth_deg": 330,
+   "source": "scaleup"
+  },
+  {
+   "name": "BIRD_RATTLE",
+   "short": "bird_rattle",
+   "category": "thin_parts",
+   "group": "bird_rattle",
+   "input_azimuth_deg": 45,
+   "source": "scaleup"
+  },
+  {
+   "name": "BUNNY_RATTLE",
+   "short": "bunny_rattle",
+   "category": "thin_parts",
+   "group": "bunny_rattle",
+   "input_azimuth_deg": 135,
+   "source": "scaleup"
+  },
+  {
+   "name": "HAMMER_PEG",
+   "short": "hammer_peg",
+   "category": "thin_parts",
+   "group": "hammer_peg",
+   "input_azimuth_deg": 255,
+   "source": "scaleup"
+  },
+  {
+   "name": "Avengers_Thor_PLlrpYniaeB",
+   "short": "thor",
+   "category": "hidden_back",
+   "group": "thor",
+   "input_azimuth_deg": 255,
+   "source": "scaleup"
+  },
+  {
+   "name": "SpiderMan_Titan_Hero_12Inch_Action_Figure_5Hnn4mtkFsP",
+   "short": "spiderman",
+   "category": "thin_parts",
+   "group": "spiderman",
+   "input_azimuth_deg": 165,
+   "source": "scaleup"
+  },
+  {
+   "name": "Rexy_Glove_Heavy_Duty_Large",
+   "short": "glove",
+   "category": "thin_parts",
+   "group": "glove",
+   "input_azimuth_deg": 30,
+   "source": "scaleup"
+  },
+  {
+   "name": "Cole_Hardware_Mini_Honey_Dipper",
+   "short": "honey_dipper",
+   "category": "thin_parts",
+   "group": "honey_dipper",
+   "input_azimuth_deg": 120,
+   "source": "scaleup"
+  },
+  {
+   "name": "Progressive_Rubber_Spatulas_3_count",
+   "short": "rubber_spatulas",
+   "category": "thin_parts",
+   "group": "rubber_spatulas",
+   "input_azimuth_deg": 195,
+   "source": "scaleup"
+  },
+  {
+   "name": "Mens_Santa_Cruz_Thong_in_Chocolate_La1fo2mAovE",
+   "short": "thong_sandal",
+   "category": "thin_parts",
+   "group": "thong_sandal",
+   "input_azimuth_deg": 105,
+   "source": "scaleup"
+  },
+  {
+   "name": "NAPA_VALLEY_NAVAJO_SANDAL",
+   "short": "navajo_sandal",
+   "category": "thin_parts",
+   "group": "navajo_sandal",
+   "input_azimuth_deg": 30,
+   "source": "scaleup"
+  },
+  {
+   "name": "Spritz_Easter_Basket_Plastic_Teal",
+   "short": "easter_basket",
+   "category": "thin_parts",
+   "group": "easter_basket",
+   "input_azimuth_deg": 135,
+   "source": "scaleup"
+  },
+  {
+   "name": "Toysmith_Windem_Up_Flippin_Animals_Dog",
+   "short": "windup_dog",
+   "category": "thin_parts",
+   "group": "windup_dog",
+   "input_azimuth_deg": 225,
+   "source": "scaleup"
+  },
+  {
+   "name": "Victor_Reversible_Bookend",
+   "short": "bookend",
+   "category": "thin_parts",
+   "group": "bookend",
+   "input_azimuth_deg": 270,
+   "source": "scaleup"
+  },
+  {
+   "name": "Ocedar_Snap_On_Dust_Pan_And_Brush_1_ct",
+   "short": "dustpan",
+   "category": "hidden_back",
+   "group": "dustpan",
+   "input_azimuth_deg": 300,
+   "source": "scaleup"
+  },
+  {
+   "name": "Remington_TStudio_Hair_Dryer",
+   "short": "hair_dryer",
+   "category": "hidden_back",
+   "group": "hair_dryer",
+   "input_azimuth_deg": 300,
+   "source": "scaleup"
+  },
+  {
+   "name": "Playmates_nickelodeon_teenage_mutant_ninja_turtles_shredder",
+   "short": "shredder",
+   "category": "hidden_back",
+   "group": "tmnt",
+   "input_azimuth_deg": 270,
+   "source": "scaleup"
+  },
+  {
+   "name": "Imaginext_Castle_Ogre",
+   "short": "ogre",
+   "category": "hidden_back",
+   "group": "ogre",
+   "input_azimuth_deg": 315,
+   "source": "scaleup"
+  },
+  {
+   "name": "Marvel_Avengers_Titan_Hero_Series_Doctor_Doom",
+   "short": "doom",
+   "category": "hidden_back",
+   "group": "doom",
+   "input_azimuth_deg": 120,
+   "source": "scaleup"
+  },
+  {
+   "name": "Nickelodeon_Teenage_Mutant_Ninja_Turtles_Leonardo",
+   "short": "leonardo",
+   "category": "hidden_back",
+   "group": "tmnt",
+   "input_azimuth_deg": 45,
+   "source": "scaleup"
+  },
+  {
+   "name": "Nickelodeon_Teenage_Mutant_Ninja_Turtles_Raphael",
+   "short": "raphael",
+   "category": "hidden_back",
+   "group": "tmnt",
+   "input_azimuth_deg": 300,
+   "source": "scaleup"
+  },
+  {
+   "name": "Playmates_Industrial_CoSplinter_Teenage_Mutant_Ninja_Turtle_Action_Figure",
+   "short": "splinter",
+   "category": "hidden_back",
+   "group": "tmnt",
+   "input_azimuth_deg": 270,
+   "source": "scaleup"
+  },
+  {
+   "name": "Android_Lego",
+   "short": "android_lego",
+   "category": "hidden_back",
+   "group": "android",
+   "input_azimuth_deg": 300,
+   "source": "scaleup"
+  },
+  {
+   "name": "Avengers_Gamma_Green_Smash_Fists",
+   "short": "hulk_fists",
+   "category": "hidden_back",
+   "group": "hulk_fists",
+   "input_azimuth_deg": 135,
+   "source": "scaleup"
+  },
+  {
+   "name": "3D_Dollhouse_Happy_Brother",
+   "short": "dh_brother",
+   "category": "hidden_back",
+   "group": "dh_brother",
+   "input_azimuth_deg": 285,
+   "source": "scaleup"
+  },
+  {
+   "name": "3D_Dollhouse_Sofa",
+   "short": "dh_sofa",
+   "category": "hidden_back",
+   "group": "dh_sofa",
+   "input_azimuth_deg": 300,
+   "source": "scaleup"
+  },
+  {
+   "name": "GRANDFATHER_DOLL",
+   "short": "grandfather",
+   "category": "hidden_back",
+   "group": "doll",
+   "input_azimuth_deg": 120,
+   "source": "scaleup"
+  },
+  {
+   "name": "GRANDMOTHER",
+   "short": "grandmother",
+   "category": "hidden_back",
+   "group": "doll",
+   "input_azimuth_deg": 105,
+   "source": "scaleup"
+  },
+  {
+   "name": "Sootheze_Cold_Therapy_Elephant",
+   "short": "plush_elephant",
+   "category": "hidden_back",
+   "group": "plush_elephant",
+   "input_azimuth_deg": 210,
+   "source": "scaleup"
+  },
+  {
+   "name": "Sootheze_Toasty_Orca",
+   "short": "plush_orca",
+   "category": "hidden_back",
+   "group": "plush_orca",
+   "input_azimuth_deg": 225,
+   "source": "scaleup"
+  },
+  {
+   "name": "Lovable_Huggable_Cuddly_Boutique_Teddy_Bear_Beige",
+   "short": "teddy",
+   "category": "hidden_back",
+   "group": "teddy",
+   "input_azimuth_deg": 75,
+   "source": "scaleup"
+  },
+  {
+   "name": "DANCING_ALLIGATOR",
+   "short": "alligator",
+   "category": "hidden_back",
+   "group": "alligator",
+   "input_azimuth_deg": 195,
+   "source": "scaleup"
+  },
+  {
+   "name": "My_First_Wiggle_Crocodile",
+   "short": "croc_toy",
+   "category": "hidden_back",
+   "group": "croc_toy",
+   "input_azimuth_deg": 285,
+   "source": "scaleup"
+  },
+  {
+   "name": "My_First_Rolling_Lion",
+   "short": "rolling_lion",
+   "category": "hidden_back",
+   "group": "rolling_lion",
+   "input_azimuth_deg": 300,
+   "source": "scaleup"
+  },
+  {
+   "name": "CHICKEN_NESTING",
+   "short": "chicken_nest",
+   "category": "hidden_back",
+   "group": "chicken_nest",
+   "input_azimuth_deg": 90,
+   "source": "scaleup"
+  },
+  {
+   "name": "LACING_SHEEP",
+   "short": "sheep",
+   "category": "hidden_back",
+   "group": "sheep",
+   "input_azimuth_deg": 15,
+   "source": "scaleup"
+  },
+  {
+   "name": "OWL_SORTER",
+   "short": "owl",
+   "category": "hidden_back",
+   "group": "owl",
+   "input_azimuth_deg": 120,
+   "source": "scaleup"
+  },
+  {
+   "name": "SIT_N_WALK_PUPPY",
+   "short": "puppy",
+   "category": "hidden_back",
+   "group": "puppy",
+   "input_azimuth_deg": 0,
+   "source": "scaleup"
+  },
+  {
+   "name": "STACKING_BEAR",
+   "short": "stacking_bear",
+   "category": "hidden_back",
+   "group": "stacking_bear",
+   "input_azimuth_deg": 300,
+   "source": "scaleup"
+  },
+  {
+   "name": "POUNDING_MUSHROOMS",
+   "short": "mushrooms",
+   "category": "hidden_back",
+   "group": "mushrooms",
+   "input_azimuth_deg": 90,
+   "source": "scaleup"
+  },
+  {
+   "name": "Circo_Fish_Toothbrush_Holder_14995988",
+   "short": "fish_holder",
+   "category": "hidden_back",
+   "group": "fish_holder",
+   "input_azimuth_deg": 195,
+   "source": "scaleup"
+  },
+  {
+   "name": "Vtech_Roll_Learn_Turtle",
+   "short": "vtech_turtle",
+   "category": "hidden_back",
+   "group": "vtech_turtle",
+   "input_azimuth_deg": 30,
+   "source": "scaleup"
+  },
+  {
+   "name": "Vtech_Cruise_Learn_Car_25_Years",
+   "short": "vtech_car",
+   "category": "hidden_back",
+   "group": "vtech_car",
+   "input_azimuth_deg": 30,
+   "source": "scaleup"
+  },
+  {
+   "name": "BABY_CAR",
+   "short": "baby_car",
+   "category": "hidden_back",
+   "group": "baby_car",
+   "input_azimuth_deg": 255,
+   "source": "scaleup"
+  },
+  {
+   "name": "CAR_CARRIER_TRAIN",
+   "short": "car_carrier",
+   "category": "hidden_back",
+   "group": "car_carrier",
+   "input_azimuth_deg": 225,
+   "source": "scaleup"
+  },
+  {
+   "name": "COAST_GUARD_BOAT",
+   "short": "coast_guard",
+   "category": "hidden_back",
+   "group": "coast_guard",
+   "input_azimuth_deg": 210,
+   "source": "scaleup"
+  },
+  {
+   "name": "FIRE_ENGINE",
+   "short": "fire_engine",
+   "category": "hidden_back",
+   "group": "fire",
+   "input_azimuth_deg": 225,
+   "source": "scaleup"
+  },
+  {
+   "name": "MINI_FIRE_ENGINE",
+   "short": "mini_fire_engine",
+   "category": "hidden_back",
+   "group": "fire",
+   "input_azimuth_deg": 195,
+   "source": "scaleup"
+  },
+  {
+   "name": "MINI_ROLLER",
+   "short": "mini_roller",
+   "category": "hidden_back",
+   "group": "mini_roller",
+   "input_azimuth_deg": 0,
+   "source": "scaleup"
+  },
+  {
+   "name": "BUNNY_RACER",
+   "short": "bunny_racer",
+   "category": "hidden_back",
+   "group": "racer",
+   "input_azimuth_deg": 90,
+   "source": "scaleup"
+  },
+  {
+   "name": "Sonny_School_Bus",
+   "short": "sonny_bus",
+   "category": "hidden_back",
+   "group": "sonny_bus",
+   "input_azimuth_deg": 180,
+   "source": "scaleup"
+  },
+  {
+   "name": "SPEED_BOAT",
+   "short": "speed_boat",
+   "category": "hidden_back",
+   "group": "speed_boat",
+   "input_azimuth_deg": 210,
+   "source": "scaleup"
+  },
+  {
+   "name": "SORTING_BUS",
+   "short": "sorting_bus",
+   "category": "hidden_back",
+   "group": "sorting_bus",
+   "input_azimuth_deg": 195,
+   "source": "scaleup"
+  },
+  {
+   "name": "SORTING_TRAIN",
+   "short": "sorting_train",
+   "category": "hidden_back",
+   "group": "sorting_train",
+   "input_azimuth_deg": 180,
+   "source": "scaleup"
+  },
+  {
+   "name": "Thomas_Friends_Woodan_Railway_Henry",
+   "short": "henry",
+   "category": "hidden_back",
+   "group": "thomas",
+   "input_azimuth_deg": 105,
+   "source": "scaleup"
+  },
+  {
+   "name": "Thomas_Friends_Wooden_Railway_Porter_5JzRhMm3a9o",
+   "short": "porter",
+   "category": "hidden_back",
+   "group": "thomas",
+   "input_azimuth_deg": 30,
+   "source": "scaleup"
+  },
+  {
+   "name": "PEEKABOO_ROLLER",
+   "short": "peekaboo_roller",
+   "category": "hidden_back",
+   "group": "peekaboo_roller",
+   "input_azimuth_deg": 0,
+   "source": "scaleup"
+  },
+  {
+   "name": "Melissa_Doug_Cart_Turtle_Block",
+   "short": "turtle_cart",
+   "category": "hidden_back",
+   "group": "turtle_cart",
+   "input_azimuth_deg": 60,
+   "source": "scaleup"
+  },
+  {
+   "name": "Granimals_20_Wooden_ABC_Blocks_Wagon",
+   "short": "wagon",
+   "category": "hidden_back",
+   "group": "wagon",
+   "input_azimuth_deg": 135,
+   "source": "scaleup"
+  },
+  {
+   "name": "Black_Decker_Stainless_Steel_Toaster_4_Slice",
+   "short": "toaster4",
+   "category": "hidden_back",
+   "group": "toaster4",
+   "input_azimuth_deg": 270,
+   "source": "scaleup"
+  },
+  {
+   "name": "Black_and_Decker_TR3500SD_2Slice_Toaster",
+   "short": "toaster2",
+   "category": "hidden_back",
+   "group": "toaster2",
+   "input_azimuth_deg": 240,
+   "source": "scaleup"
+  },
+  {
+   "name": "TriStar_Products_PPC_Power_Pressure_Cooker_XL_in_Black",
+   "short": "pressure_cooker",
+   "category": "hidden_back",
+   "group": "pressure_cooker",
+   "input_azimuth_deg": 150,
+   "source": "scaleup"
+  },
+  {
+   "name": "Aroma_Stainless_Steel_Milk_Frother_2_Cup",
+   "short": "milk_frother",
+   "category": "hidden_back",
+   "group": "milk_frother",
+   "input_azimuth_deg": 300,
+   "source": "scaleup"
+  },
+  {
+   "name": "Crosley_Alarm_Clock_Vintage_Metal",
+   "short": "alarm_clock",
+   "category": "hidden_back",
+   "group": "alarm_clock",
+   "input_azimuth_deg": 300,
+   "source": "scaleup"
+  },
+  {
+   "name": "Nikon_1_AW1_w11275mm_Lens_Silver",
+   "short": "camera",
+   "category": "symmetric",
+   "group": "camera",
+   "input_azimuth_deg": 150,
+   "source": "scaleup"
+  },
+  {
+   "name": "Razer_Naga_MMO_Gaming_Mouse",
+   "short": "mouse_naga",
+   "category": "hidden_back",
+   "group": "mouse_naga",
+   "input_azimuth_deg": 15,
+   "source": "scaleup"
+  },
+  {
+   "name": "Razer_Taipan_White_Ambidextrous_Gaming_Mouse",
+   "short": "mouse_taipan",
+   "category": "hidden_back",
+   "group": "mouse_taipan",
+   "input_azimuth_deg": 165,
+   "source": "scaleup"
+  },
+  {
+   "name": "Jansport_School_Backpack_Blue_Streak",
+   "short": "backpack",
+   "category": "hidden_back",
+   "group": "backpack",
+   "input_azimuth_deg": 240,
+   "source": "scaleup"
+  },
+  {
+   "name": "Ortho_Forward_Facing",
+   "short": "car_seat",
+   "category": "hidden_back",
+   "group": "car_seat",
+   "input_azimuth_deg": 240,
+   "source": "scaleup"
+  },
+  {
+   "name": "ProSport_Harness_to_Booster_Seat",
+   "short": "booster_seat",
+   "category": "symmetric",
+   "group": "booster_seat",
+   "input_azimuth_deg": 210,
+   "source": "scaleup"
+  },
+  {
+   "name": "Rubbermaid_Large_Drainer",
+   "short": "drainer",
+   "category": "hidden_back",
+   "group": "drainer",
+   "input_azimuth_deg": 285,
+   "source": "scaleup"
+  },
+  {
+   "name": "Target_Basket_Medium",
+   "short": "basket",
+   "category": "hidden_back",
+   "group": "basket",
+   "input_azimuth_deg": 75,
+   "source": "scaleup"
+  },
+  {
+   "name": "RJ_Rabbit_Easter_Basket_Blue",
+   "short": "rabbit_basket",
+   "category": "hidden_back",
+   "group": "rabbit_basket",
+   "input_azimuth_deg": 345,
+   "source": "scaleup"
+  },
+  {
+   "name": "Markings_Desk_Caddy",
+   "short": "desk_caddy",
+   "category": "hidden_back",
+   "group": "desk_caddy",
+   "input_azimuth_deg": 195,
+   "source": "scaleup"
+  },
+  {
+   "name": "Full_Circle_Happy_Scraps_Out_Collector_Gray",
+   "short": "scraps_collector",
+   "category": "hidden_back",
+   "group": "scraps_collector",
+   "input_azimuth_deg": 300,
+   "source": "scaleup"
+  },
+  {
+   "name": "Grreat_Choice_Dog_Double_Dish_Plastic_Blue",
+   "short": "double_dish",
+   "category": "hidden_back",
+   "group": "double_dish",
+   "input_azimuth_deg": 315,
+   "source": "scaleup"
+  },
+  {
+   "name": "ASICS_GEL1140V_WhiteBlackSilver",
+   "short": "asics1140",
+   "category": "hidden_back",
+   "group": "asics1140",
+   "input_azimuth_deg": 210,
+   "source": "scaleup"
+  },
+  {
+   "name": "Reebok_KAMIKAZE_II_MID",
+   "short": "kamikaze",
+   "category": "hidden_back",
+   "group": "kamikaze",
+   "input_azimuth_deg": 210,
+   "source": "scaleup"
+  },
+  {
+   "name": "Reebok_PUMP_OMNI_LITE_HLS",
+   "short": "pump_omni",
+   "category": "hidden_back",
+   "group": "pump_omni",
+   "input_azimuth_deg": 195,
+   "source": "scaleup"
+  },
+  {
+   "name": "Reebok_ZIGTECH_SHARK_MAYHEM360",
+   "short": "zigtech",
+   "category": "hidden_back",
+   "group": "zigtech",
+   "input_azimuth_deg": 195,
+   "source": "scaleup"
+  },
+  {
+   "name": "Timberland_Mens_Earthkeepers_Newmarket_6Inch_Cupsole_Boot",
+   "short": "timberland_boot",
+   "category": "hidden_back",
+   "group": "timberland_boot",
+   "input_azimuth_deg": 195,
+   "source": "scaleup"
+  },
+  {
+   "name": "UGG_Classic_Tall_Womens_Boots_Chestnut_7",
+   "short": "ugg_tall",
+   "category": "hidden_back",
+   "group": "ugg_tall",
+   "input_azimuth_deg": 30,
+   "source": "scaleup"
+  },
+  {
+   "name": "Tory_Burch_Kiernan_Riding_Boot",
+   "short": "riding_boot",
+   "category": "hidden_back",
+   "group": "riding_boot",
+   "input_azimuth_deg": 195,
+   "source": "scaleup"
+  },
+  {
+   "name": "Womens_Hikerfish_Boot_in_Black_Leopard_bVSNY1Le1sm",
+   "short": "hikerfish",
+   "category": "hidden_back",
+   "group": "hikerfish",
+   "input_azimuth_deg": 120,
+   "source": "scaleup"
+  },
+  {
+   "name": "MARTIN_WEDGE_LACE_BOOT",
+   "short": "wedge_boot",
+   "category": "hidden_back",
+   "group": "wedge_boot",
+   "input_azimuth_deg": 30,
+   "source": "scaleup"
+  },
+  {
+   "name": "adizero_F50_TRX_FG_LEA",
+   "short": "f50_cleat",
+   "category": "hidden_back",
+   "group": "f50_cleat",
+   "input_azimuth_deg": 210,
+   "source": "scaleup"
+  },
+  {
+   "name": "Cream_Tieks_Italian_Leather_Ballet_Flats",
+   "short": "ballet_flat",
+   "category": "hidden_back",
+   "group": "ballet_flat",
+   "input_azimuth_deg": 225,
+   "source": "scaleup"
+  },
+  {
+   "name": "Mens_Tremont_Kiltie_Tassel_Loafer_in_Black_Amaretto",
+   "short": "loafer",
+   "category": "hidden_back",
+   "group": "loafer",
+   "input_azimuth_deg": 210,
+   "source": "scaleup"
+  },
+  {
+   "name": "REEF_BANTU",
+   "short": "reef_bantu",
+   "category": "hidden_back",
+   "group": "reef_bantu",
+   "input_azimuth_deg": 195,
+   "source": "scaleup"
+  },
+  {
+   "name": "adiZero_Slide_2_SC",
+   "short": "slide",
+   "category": "hidden_back",
+   "group": "slide",
+   "input_azimuth_deg": 255,
+   "source": "scaleup"
+  },
+  {
+   "name": "Womens_Teva_Capistrano_Bootie",
+   "short": "teva_bootie",
+   "category": "hidden_back",
+   "group": "teva_bootie",
+   "input_azimuth_deg": 195,
+   "source": "scaleup"
+  },
+  {
+   "name": "DPC_Handmade_Hat_Brown",
+   "short": "hat",
+   "category": "symmetric",
+   "group": "hat",
+   "input_azimuth_deg": 210,
+   "source": "scaleup"
+  },
+  {
+   "name": "JBL_Charge_Speaker_portable_wireless_wired_Green",
+   "short": "jbl_speaker",
+   "category": "symmetric",
+   "group": "jbl_speaker",
+   "input_azimuth_deg": 120,
+   "source": "scaleup"
+  },
+  {
+   "name": "Cole_Hardware_School_Bell_Solid_Brass_38",
+   "short": "school_bell",
+   "category": "symmetric",
+   "group": "school_bell",
+   "input_azimuth_deg": 255,
+   "source": "scaleup"
+  },
+  {
+   "name": "ACE_Coffee_Mug_Kristen_16_oz_cup",
+   "short": "mug_ace",
+   "category": "symmetric",
+   "group": "mug_ace",
+   "input_azimuth_deg": 150,
+   "source": "scaleup"
+  },
+  {
+   "name": "Threshold_Porcelain_Coffee_Mug_All_Over_Bead_White",
+   "short": "mug_bead",
+   "category": "symmetric",
+   "group": "mug_bead",
+   "input_azimuth_deg": 330,
+   "source": "scaleup"
+  },
+  {
+   "name": "Threshold_Porcelain_Pitcher_White",
+   "short": "pitcher",
+   "category": "symmetric",
+   "group": "pitcher",
+   "input_azimuth_deg": 150,
+   "source": "scaleup"
+  },
+  {
+   "name": "Threshold_Bead_Cereal_Bowl_White",
+   "short": "cereal_bowl",
+   "category": "symmetric",
+   "group": "cereal_bowl",
+   "input_azimuth_deg": 315,
+   "source": "scaleup"
+  },
+  {
+   "name": "Now_Designs_Bowl_Akita_Black",
+   "short": "akita_bowl",
+   "category": "symmetric",
+   "group": "akita_bowl",
+   "input_azimuth_deg": 225,
+   "source": "scaleup"
+  },
+  {
+   "name": "Footed_Bowl_Sand",
+   "short": "footed_bowl",
+   "category": "symmetric",
+   "group": "footed_bowl",
+   "input_azimuth_deg": 0,
+   "source": "scaleup"
+  },
+  {
+   "name": "Sea_to_Summit_Xl_Bowl",
+   "short": "summit_bowl",
+   "category": "symmetric",
+   "group": "summit_bowl",
+   "input_azimuth_deg": 15,
+   "source": "scaleup"
+  },
+  {
+   "name": "Ecoforms_Plant_Container_URN_NAT",
+   "short": "urn",
+   "category": "symmetric",
+   "group": "urn",
+   "input_azimuth_deg": 120,
+   "source": "scaleup"
+  },
+  {
+   "name": "Central_Garden_Flower_Pot_Goo_425",
+   "short": "flower_pot",
+   "category": "symmetric",
+   "group": "flower_pot",
+   "input_azimuth_deg": 120,
+   "source": "scaleup"
+  },
+  {
+   "name": "Cole_Hardware_Orchid_Pot_85",
+   "short": "orchid_pot",
+   "category": "symmetric",
+   "group": "orchid_pot",
+   "input_azimuth_deg": 195,
+   "source": "scaleup"
+  },
+  {
+   "name": "Cole_Hardware_Electric_Pot_Cabana_55",
+   "short": "electric_pot",
+   "category": "symmetric",
+   "group": "electric_pot",
+   "input_azimuth_deg": 75,
+   "source": "scaleup"
+  },
+  {
+   "name": "Nordic_Ware_Original_Bundt_Pan",
+   "short": "bundt_pan",
+   "category": "symmetric",
+   "group": "bundt_pan",
+   "input_azimuth_deg": 210,
+   "source": "scaleup"
+  },
+  {
+   "name": "Top_Paw_Dog_Bowl_Blue_Paw_Bone_Ceramic_25_fl_oz_total",
+   "short": "dog_bowl",
+   "category": "symmetric",
+   "group": "dog_bowl",
+   "input_azimuth_deg": 210,
+   "source": "scaleup"
+  },
+  {
+   "name": "Weston_No_22_Cajun_Jerky_Tonic_12_fl_oz_nLj64ZnGwDh",
+   "short": "bottle2",
+   "category": "symmetric",
+   "group": "weston",
+   "input_azimuth_deg": 210,
+   "source": "scaleup"
+  },
+  {
+   "name": "Kong_Puppy_Teething_Rubber_Small_Pink",
+   "short": "kong",
+   "category": "symmetric",
+   "group": "kong",
+   "input_azimuth_deg": 330,
+   "source": "scaleup"
+  },
+  {
+   "name": "STACKING_RING",
+   "short": "stacking_ring",
+   "category": "symmetric",
+   "group": "stacking_ring",
+   "input_azimuth_deg": 0,
+   "source": "scaleup"
+  },
+  {
+   "name": "Hefty_Waste_Basket_Decorative_Bronze_85_liter",
+   "short": "waste_basket",
+   "category": "symmetric",
+   "group": "waste_basket",
+   "input_azimuth_deg": 300,
+   "source": "scaleup"
+  },
+  {
+   "name": "BIA_Cordon_Bleu_White_Porcelain_Utensil_Holder_900028",
+   "short": "utensil_holder",
+   "category": "symmetric",
+   "group": "utensil_holder",
+   "input_azimuth_deg": 45,
+   "source": "scaleup"
+  },
+  {
+   "name": "HeavyDuty_Flashlight",
+   "short": "flashlight",
+   "category": "symmetric",
+   "group": "flashlight",
+   "input_azimuth_deg": 150,
+   "source": "scaleup"
+  },
+  {
+   "name": "Toys_R_Us_Treat_Dispenser_Smart_Puzzle_Foobler",
+   "short": "foobler",
+   "category": "symmetric",
+   "group": "foobler",
+   "input_azimuth_deg": 90,
+   "source": "scaleup"
+  },
+  {
+   "name": "JS_WINGS_20_BLACK_FLAG",
+   "short": "js_wings",
+   "category": "thin_parts",
+   "group": "js_wings",
+   "input_azimuth_deg": 210,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "InterDesign_Over_Door",
+   "short": "over_door_hook",
+   "category": "thin_parts",
+   "group": "over_door_hook",
+   "input_azimuth_deg": 330,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Spectrum_Wall_Mount",
+   "short": "wall_mount",
+   "category": "thin_parts",
+   "group": "wall_mount",
+   "input_azimuth_deg": 285,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "TOOL_BELT",
+   "short": "tool_belt",
+   "category": "thin_parts",
+   "group": "tool_belt",
+   "input_azimuth_deg": 315,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "OVAL_XYLOPHONE",
+   "short": "xylophone",
+   "category": "thin_parts",
+   "group": "xylophone",
+   "input_azimuth_deg": 30,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "REEF_BRAIDED_CUSHION",
+   "short": "reef_braided",
+   "category": "thin_parts",
+   "group": "reef_braided",
+   "input_azimuth_deg": 210,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Reebok_COMFORT_REEFRESH_FLIP",
+   "short": "reebok_flip",
+   "category": "thin_parts",
+   "group": "reebok_flip",
+   "input_azimuth_deg": 225,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Reef_Star_Cushion_Flipflops_Size_8_Black",
+   "short": "reef_star",
+   "category": "thin_parts",
+   "group": "reef_star",
+   "input_azimuth_deg": 210,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Santa_Cruz_Mens",
+   "short": "santa_cruz_sandal",
+   "category": "hidden_back",
+   "group": "thong_sandal",
+   "input_azimuth_deg": 195,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Samoa_onepiece",
+   "short": "samoa_sandal",
+   "category": "hidden_back",
+   "group": "samoa_sandal",
+   "input_azimuth_deg": 210,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Chelsea_BlkHeelPMP_DwxLtZNxLZZ",
+   "short": "heel_pump",
+   "category": "thin_parts",
+   "group": "heel_pump",
+   "input_azimuth_deg": 225,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "LADYBUG_BEAD",
+   "short": "ladybug",
+   "category": "hidden_back",
+   "group": "ladybug",
+   "input_azimuth_deg": 210,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "MIRACLE_POUNDING",
+   "short": "miracle_pounding",
+   "category": "hidden_back",
+   "group": "miracle_pounding",
+   "input_azimuth_deg": 120,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "PUNCH_DROP",
+   "short": "punch_drop",
+   "category": "hidden_back",
+   "group": "punch_drop",
+   "input_azimuth_deg": 150,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "TWISTED_PUZZLE",
+   "short": "twisted_puzzle",
+   "category": "hidden_back",
+   "group": "twisted_puzzle",
+   "input_azimuth_deg": 120,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "SNAIL_MEASURING_TAPE",
+   "short": "snail_tape",
+   "category": "hidden_back",
+   "group": "snail_tape",
+   "input_azimuth_deg": 0,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "HAMMER_BALL",
+   "short": "hammer_ball",
+   "category": "hidden_back",
+   "group": "hammer_ball",
+   "input_azimuth_deg": 120,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Nickelodeon_Teenage_Mutant_Ninja_Turtles_Michelangelo",
+   "short": "michelangelo",
+   "category": "hidden_back",
+   "group": "tmnt",
+   "input_azimuth_deg": 300,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Thomas_Friends_Wooden_Railway_Talking_Thomas_z7yi7UFHJRj",
+   "short": "thomas",
+   "category": "hidden_back",
+   "group": "thomas",
+   "input_azimuth_deg": 30,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Melissa_Doug_Pound_and_Roll",
+   "short": "pound_roll",
+   "category": "hidden_back",
+   "group": "pound_roll",
+   "input_azimuth_deg": 345,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Melissa_Doug_Shape_Sorting_Clock",
+   "short": "sorting_clock",
+   "category": "hidden_back",
+   "group": "sorting_clock",
+   "input_azimuth_deg": 300,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Nintendo_2DS_Crimson_Red",
+   "short": "n2ds",
+   "category": "hidden_back",
+   "group": "n2ds",
+   "input_azimuth_deg": 330,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "BlackBlack_Nintendo_3DSXL",
+   "short": "n3dsxl",
+   "category": "hidden_back",
+   "group": "n3dsxl",
+   "input_azimuth_deg": 300,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Razer_Abyssus_Ambidextrous_Gaming_Mouse",
+   "short": "mouse_abyssus",
+   "category": "hidden_back",
+   "group": "mouse_abyssus",
+   "input_azimuth_deg": 150,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Razer_BlackWidow_Ultimate_2014_Mechanical_Gaming_Keyboard",
+   "short": "keyboard_razer",
+   "category": "hidden_back",
+   "group": "keyboard_razer",
+   "input_azimuth_deg": 300,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Kanex_MultiSync_Wireless_Keyboard",
+   "short": "keyboard_kanex",
+   "category": "hidden_back",
+   "group": "keyboard_kanex",
+   "input_azimuth_deg": 300,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Markings_Letter_Holder",
+   "short": "letter_holder",
+   "category": "hidden_back",
+   "group": "desk_caddy",
+   "input_azimuth_deg": 30,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Poppin_File_Sorter_Blue",
+   "short": "file_sorter",
+   "category": "hidden_back",
+   "group": "file_sorter",
+   "input_azimuth_deg": 0,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Room_Essentials_Dish_Drainer_Collapsible_White",
+   "short": "dish_drainer",
+   "category": "hidden_back",
+   "group": "dish_drainer",
+   "input_azimuth_deg": 225,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Sterilite_Caddy_Blue_Sky_17_58_x_12_58_x_9_14",
+   "short": "caddy",
+   "category": "hidden_back",
+   "group": "caddy",
+   "input_azimuth_deg": 210,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Smith_Hawken_Woven_BasketTray_Organizer_with_3_Compartments_95_x_9_x_13",
+   "short": "basket_tray",
+   "category": "hidden_back",
+   "group": "basket_tray",
+   "input_azimuth_deg": 300,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Threshold_Porcelain_Spoon_Rest_White",
+   "short": "spoon_rest",
+   "category": "hidden_back",
+   "group": "spoon_rest",
+   "input_azimuth_deg": 240,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Threshold_Bamboo_Ceramic_Soap_Dish",
+   "short": "soap_dish",
+   "category": "hidden_back",
+   "group": "soap_dish",
+   "input_azimuth_deg": 345,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Corningware_CW_by_Corningware_3qt_Oblong_Casserole_Dish_Blue",
+   "short": "casserole",
+   "category": "hidden_back",
+   "group": "casserole",
+   "input_azimuth_deg": 300,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Cole_Hardware_Butter_Dish_Square_Red",
+   "short": "butter_dish",
+   "category": "hidden_back",
+   "group": "butter_dish",
+   "input_azimuth_deg": 255,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Digital_Camo_Double_Decker_Lunch_Bag",
+   "short": "lunch_bag_camo",
+   "category": "hidden_back",
+   "group": "lunch_bag_camo",
+   "input_azimuth_deg": 90,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Embark_Lunch_Cooler_Blue",
+   "short": "lunch_cooler",
+   "category": "hidden_back",
+   "group": "lunch_cooler",
+   "input_azimuth_deg": 330,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Olive_Kids_Birdie_Sidekick_Backpack",
+   "short": "olive_backpack",
+   "category": "hidden_back",
+   "group": "olive_backpack",
+   "input_azimuth_deg": 150,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Olive_Kids_Dinosaur_Land_Lunch_Box",
+   "short": "olive_lunchbox",
+   "category": "hidden_back",
+   "group": "olive_lunchbox",
+   "input_azimuth_deg": 120,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Big_Dot_Aqua_Pencil_Case",
+   "short": "pencil_case",
+   "category": "hidden_back",
+   "group": "pencil_case",
+   "input_azimuth_deg": 270,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "US_Army_Stash_Lunch_Bag",
+   "short": "army_lunch_bag",
+   "category": "hidden_back",
+   "group": "army_lunch_bag",
+   "input_azimuth_deg": 150,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Paul_Frank_Dot_Lunch_Box",
+   "short": "pf_lunchbox",
+   "category": "hidden_back",
+   "group": "pf_lunchbox",
+   "input_azimuth_deg": 120,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "11pro_SL_TRX_FG",
+   "short": "cleat_11pro",
+   "category": "hidden_back",
+   "group": "f50_cleat",
+   "input_azimuth_deg": 210,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Predator_LZ_TRX_FG",
+   "short": "cleat_predator",
+   "category": "hidden_back",
+   "group": "f50_cleat",
+   "input_azimuth_deg": 210,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "ASICS_GELAce_Pro_Pearl_WhitePink",
+   "short": "asics_ace",
+   "category": "hidden_back",
+   "group": "asics_ace",
+   "input_azimuth_deg": 210,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "ASICS_HyperRocketgirl_SP_5_WhiteMalibu_BlueBlack",
+   "short": "asics_spike",
+   "category": "hidden_back",
+   "group": "asics_spike",
+   "input_azimuth_deg": 210,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Ghost_6_Color_BlckWhtLavaSlvrCitrus_Size_80",
+   "short": "brooks_ghost",
+   "category": "hidden_back",
+   "group": "brooks_ghost",
+   "input_azimuth_deg": 210,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Cascadia_8_Color_AquariusHibscsBearingSeaBlk_Size_50",
+   "short": "brooks_cascadia",
+   "category": "hidden_back",
+   "group": "brooks_cascadia",
+   "input_azimuth_deg": 30,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Chelsea_lo_fl_rdheel_nQ0LPNF1oMw",
+   "short": "chelsea_flat",
+   "category": "hidden_back",
+   "group": "chelsea_flat",
+   "input_azimuth_deg": 135,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Colton_Wntr_Chukka_y4jO0I8JQFW",
+   "short": "colton_chukka",
+   "category": "hidden_back",
+   "group": "colton_chukka",
+   "input_azimuth_deg": 210,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Court_Attitude",
+   "short": "court_attitude",
+   "category": "hidden_back",
+   "group": "court_attitude",
+   "input_azimuth_deg": 195,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "D_ROSE_773_II_Kqclsph05pE",
+   "short": "drose",
+   "category": "hidden_back",
+   "group": "drose",
+   "input_azimuth_deg": 195,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "LEUCIPPUS_ADIPURE",
+   "short": "leucippus",
+   "category": "hidden_back",
+   "group": "leucippus",
+   "input_azimuth_deg": 210,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "GIRLS_DECKHAND",
+   "short": "girls_deckhand",
+   "category": "hidden_back",
+   "group": "girls_deckhand",
+   "input_azimuth_deg": 210,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "SAMBA_HEMP",
+   "short": "samba",
+   "category": "hidden_back",
+   "group": "samba",
+   "input_azimuth_deg": 210,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "SUPERSTAR_CLR",
+   "short": "superstar",
+   "category": "hidden_back",
+   "group": "superstar",
+   "input_azimuth_deg": 210,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "TERREX_FAST_X_GTX",
+   "short": "terrex_gtx",
+   "category": "hidden_back",
+   "group": "terrex",
+   "input_azimuth_deg": 195,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "TOP_TEN_HI",
+   "short": "top_ten",
+   "category": "hidden_back",
+   "group": "top_ten",
+   "input_azimuth_deg": 195,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "ZX700_lYiwcTIekXk",
+   "short": "zx700",
+   "category": "hidden_back",
+   "group": "zx700",
+   "input_azimuth_deg": 210,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "adizero_5Tool_25",
+   "short": "adizero_5tool",
+   "category": "hidden_back",
+   "group": "adizero_5tool",
+   "input_azimuth_deg": 195,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Great_Jones_Wingtip",
+   "short": "great_jones",
+   "category": "hidden_back",
+   "group": "great_jones",
+   "input_azimuth_deg": 195,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Rayna_BootieWP",
+   "short": "rayna_bootie",
+   "category": "hidden_back",
+   "group": "rayna_bootie",
+   "input_azimuth_deg": 195,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Mens_Billfish_Slip_On_in_Coffee_e8bPKE9Lfgo",
+   "short": "billfish_slipon",
+   "category": "hidden_back",
+   "group": "billfish_slipon",
+   "input_azimuth_deg": 135,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Mens_Mako_Canoe_Moc_2Eye_Boat_Shoe_in_Coffee_9d05GG33QQQ",
+   "short": "mako_moc",
+   "category": "hidden_back",
+   "group": "mako_moc",
+   "input_azimuth_deg": 210,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Mens_Gold_Cup_ASV_Capetown_Penny_Loafer_in_Black_EjPnk3E8fCs",
+   "short": "penny_loafer",
+   "category": "hidden_back",
+   "group": "penny_loafer",
+   "input_azimuth_deg": 210,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Womens_Betty_Chukka_Boot_in_Navy_aEE8OqvMII4",
+   "short": "betty_chukka",
+   "category": "hidden_back",
+   "group": "betty_chukka",
+   "input_azimuth_deg": 30,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Womens_Canvas_Bahama_in_Black",
+   "short": "bahama",
+   "category": "hidden_back",
+   "group": "bahama",
+   "input_azimuth_deg": 120,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Reebok_BREAKPOINT_MID",
+   "short": "reebok_breakpoint",
+   "category": "hidden_back",
+   "group": "reebok_breakpoint",
+   "input_azimuth_deg": 195,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Reebok_DMX_MAX_PLUS_RAINWALKER",
+   "short": "reebok_rainwalker",
+   "category": "hidden_back",
+   "group": "reebok_rainwalker",
+   "input_azimuth_deg": 210,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Reebok_R_CROSSFIT_OLY_UFORM",
+   "short": "reebok_oly",
+   "category": "hidden_back",
+   "group": "reebok_oly",
+   "input_azimuth_deg": 195,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Reebok_ZIGSTORM",
+   "short": "reebok_zigstorm",
+   "category": "hidden_back",
+   "group": "reebok_zigstorm",
+   "input_azimuth_deg": 120,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Timberland_Mens_Earthkeepers_Stormbuck_Chukka",
+   "short": "timberland_chukka",
+   "category": "hidden_back",
+   "group": "timberland_chukka",
+   "input_azimuth_deg": 195,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Timberland_Mens_Classic_2Eye_Boat_Shoe",
+   "short": "timberland_boat",
+   "category": "hidden_back",
+   "group": "timberland_boat",
+   "input_azimuth_deg": 210,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "UGG_Bailey_Bow_Womens_Clogs_Black_7",
+   "short": "ugg_clog",
+   "category": "hidden_back",
+   "group": "ugg_clog",
+   "input_azimuth_deg": 30,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "UGG_Bailey_Button_Womens_Boots_Black_7",
+   "short": "ugg_button",
+   "category": "hidden_back",
+   "group": "ugg_button",
+   "input_azimuth_deg": 195,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "UGG_Jena_Womens_Java_7",
+   "short": "ugg_jena",
+   "category": "hidden_back",
+   "group": "ugg_jena",
+   "input_azimuth_deg": 195,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Tory_Burch_Sabe_65mm_Bootie_Split_Suede_in_Caramel",
+   "short": "sabe_bootie",
+   "category": "hidden_back",
+   "group": "sabe_bootie",
+   "input_azimuth_deg": 195,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Bradshaw_International_11642_7_Qt_MP_Plastic_Bowl",
+   "short": "plastic_bowl",
+   "category": "symmetric",
+   "group": "plastic_bowl",
+   "input_azimuth_deg": 210,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "BIA_Porcelain_Ramekin_With_Glazed_Rim_35_45_oz_cup",
+   "short": "ramekin_bia",
+   "category": "symmetric",
+   "group": "ramekin",
+   "input_azimuth_deg": 180,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Utana_5_Porcelain_Ramekin_Large",
+   "short": "ramekin_utana",
+   "category": "symmetric",
+   "group": "ramekin",
+   "input_azimuth_deg": 285,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Chef_Style_Round_Cake_Pan_9_inch_pan",
+   "short": "cake_pan",
+   "category": "symmetric",
+   "group": "cake_pan",
+   "input_azimuth_deg": 345,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Cole_Hardware_Deep_Bowl_Good_Earth_1075",
+   "short": "deep_bowl",
+   "category": "symmetric",
+   "group": "deep_bowl",
+   "input_azimuth_deg": 150,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Cole_Hardware_Flower_Pot_1025",
+   "short": "flower_pot2",
+   "category": "symmetric",
+   "group": "flower_pot2",
+   "input_azimuth_deg": 105,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Cole_Hardware_Plant_Saucer_Glazed_9",
+   "short": "plant_saucer",
+   "category": "symmetric",
+   "group": "plant_saucer",
+   "input_azimuth_deg": 210,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Curver_Storage_Bin_Black_Small",
+   "short": "storage_bin",
+   "category": "symmetric",
+   "group": "storage_bin",
+   "input_azimuth_deg": 270,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "DPC_tropical_Trends_Hat",
+   "short": "hat2",
+   "category": "symmetric",
+   "group": "hat",
+   "input_azimuth_deg": 210,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Down_To_Earth_Orchid_Pot_Ceramic_Lime",
+   "short": "orchid_pot2",
+   "category": "symmetric",
+   "group": "orchid_pot2",
+   "input_azimuth_deg": 345,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Ecoforms_Plant_Bowl_Atlas_Low",
+   "short": "eco_atlas",
+   "category": "symmetric",
+   "group": "eco_atlas",
+   "input_azimuth_deg": 210,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Ecoforms_Plant_Container_QP6CORAL",
+   "short": "eco_quadra",
+   "category": "symmetric",
+   "group": "eco_quadra",
+   "input_azimuth_deg": 75,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Ecoforms_Plant_Container_S24NATURAL",
+   "short": "eco_s24",
+   "category": "symmetric",
+   "group": "eco_s24",
+   "input_azimuth_deg": 225,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Ecoforms_Plant_Plate_S11Turquoise",
+   "short": "eco_plate",
+   "category": "symmetric",
+   "group": "eco_plate",
+   "input_azimuth_deg": 195,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Ecoforms_Cup_B4_SAN",
+   "short": "eco_cup",
+   "category": "symmetric",
+   "group": "eco_cup",
+   "input_azimuth_deg": 30,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Ecoforms_Plant_Container_12_Pot_Nova",
+   "short": "eco_nova",
+   "category": "symmetric",
+   "group": "eco_nova",
+   "input_azimuth_deg": 330,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Ecoforms_Garden_Pot_GP16ATurquois",
+   "short": "eco_gp16",
+   "category": "symmetric",
+   "group": "eco_gp16",
+   "input_azimuth_deg": 210,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Grreatv_Choice_Dog_Bowl_Gray_Bones_Plastic_20_fl_oz_total",
+   "short": "dog_bowl_plastic",
+   "category": "symmetric",
+   "group": "dog_bowl_plastic",
+   "input_azimuth_deg": 300,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "In_Green_Company_Surface_Saver_Ring_10_Terra_Cotta",
+   "short": "saver_ring",
+   "category": "symmetric",
+   "group": "saver_ring",
+   "input_azimuth_deg": 210,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Logitech_Ultimate_Ears_Boom_Wireless_Speaker_Night_Black",
+   "short": "ue_boom",
+   "category": "symmetric",
+   "group": "ue_boom",
+   "input_azimuth_deg": 300,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Room_Essentials_Mug_White_Yellow",
+   "short": "mug_re",
+   "category": "symmetric",
+   "group": "mug_re",
+   "input_azimuth_deg": 165,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Room_Essentials_Salad_Plate_Turquoise",
+   "short": "salad_plate",
+   "category": "symmetric",
+   "group": "salad_plate",
+   "input_azimuth_deg": 225,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Sapota_Threshold_4_Ceramic_Round_Planter_Red",
+   "short": "sapota_planter",
+   "category": "symmetric",
+   "group": "sapota_planter",
+   "input_azimuth_deg": 225,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Snack_Catcher_Snack_Dispenser",
+   "short": "snack_catcher",
+   "category": "symmetric",
+   "group": "snack_catcher",
+   "input_azimuth_deg": 270,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Threshold_Basket_Natural_Finish_Fabric_Liner_Small",
+   "short": "threshold_basket",
+   "category": "symmetric",
+   "group": "threshold_basket",
+   "input_azimuth_deg": 330,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Threshold_Bistro_Ceramic_Dinner_Plate_Ruby_Ring",
+   "short": "dinner_plate",
+   "category": "symmetric",
+   "group": "dinner_plate",
+   "input_azimuth_deg": 210,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Threshold_Porcelain_Serving_Bowl_Coupe_White",
+   "short": "serving_bowl",
+   "category": "symmetric",
+   "group": "serving_bowl",
+   "input_azimuth_deg": 345,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Threshold_Tray_Rectangle_Porcelain",
+   "short": "tray",
+   "category": "symmetric",
+   "group": "tray",
+   "input_azimuth_deg": 210,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Top_Paw_Dog_Bow_Bone_Ceramic_13_fl_oz_total",
+   "short": "dog_bowl_small",
+   "category": "symmetric",
+   "group": "dog_bowl",
+   "input_azimuth_deg": 210,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Vtech_Stack_Sing_Rings_636_Months",
+   "short": "vtech_rings",
+   "category": "symmetric",
+   "group": "vtech_rings",
+   "input_azimuth_deg": 135,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Xyli_Pure_Xylitol",
+   "short": "xylitol_bottle",
+   "category": "symmetric",
+   "group": "supp_bottle",
+   "input_azimuth_deg": 315,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "CoQ10",
+   "short": "coq10",
+   "category": "symmetric",
+   "group": "supp_bottle",
+   "input_azimuth_deg": 195,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Twinlab_100_Whey_Protein_Fuel_Chocolate",
+   "short": "whey_tub",
+   "category": "symmetric",
+   "group": "whey_tub",
+   "input_azimuth_deg": 165,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Nestle_Nesquik_Chocolate_Powder_Flavored_Milk_Additive_109_Oz_Canister",
+   "short": "nesquik",
+   "category": "symmetric",
+   "group": "nesquik",
+   "input_azimuth_deg": 210,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Phillips_Milk_of_Magnesia_Saline_Laxative_Liquid_Original",
+   "short": "magnesia",
+   "category": "symmetric",
+   "group": "magnesia",
+   "input_azimuth_deg": 285,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Shurtape_Gaffers_Tape_Silver_2_x_60_yd",
+   "short": "gaffer_tape",
+   "category": "symmetric",
+   "group": "gaffer_tape",
+   "input_azimuth_deg": 240,
+   "source": "scaleup_b3"
+  },
+  {
+   "name": "Pennington_Electric_Pot_Cabana_4",
+   "short": "electric_pot2",
+   "category": "symmetric",
+   "group": "electric_pot",
+   "input_azimuth_deg": 75,
+   "source": "scaleup_b3"
+  }
+ ],
+ "dropped_after_inspection": {
+  "triceratops": "GSO entry is an Android figure (duplicate of android)",
+  "headset_hyperx": "packaging box",
+  "neck_rest": "packaging",
+  "blender_jars": "packaging box",
+  "wipe_warmer": "packaging box",
+  "net": "multi-piece set",
+  "animal_tower": "multi-piece set",
+  "shape_sorter": "multi-piece set",
+  "happy_engine": "multi-piece set",
+  "cars2": "two separate cars",
+  "taxi_police": "two separate cars",
+  "monkey_bowling": "three separate pins",
+  "spongebob": "scattered pieces"
+ }
+}

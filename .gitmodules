@@ -1,0 +1,3 @@
+[submodule "FeasibilityCheck/third_party/TRELLIS"]
+	path = FeasibilityCheck/third_party/TRELLIS
+	url = https://github.com/microsoft/TRELLIS.git
